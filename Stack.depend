@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1767173892 source:e:\code\cpp\tp\stack\stack.cpp
+	"stack.h"
+	<iostream>
+
+1767173929 e:\code\cpp\tp\stack\stack.h
+
