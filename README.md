@@ -7,7 +7,15 @@ Stack digunakan untuk:
 - Menangani perintah UNDO–REDO  
 - Menghitung total damage berdasarkan aksi yang tersimpan  
 
-Program **tidak menggunakan STL stack** dan **tidak meminta input user**.
+Program tidak menggunakan STL stack dan tidak meminta input user
+
+---
+
+#### 🧱 Konsep Stack
+Stack bekerja dengan prinsip LIFO (Last In First Out).  
+Operasi utama yang digunakan:
+- `push`  → menambah data ke stack
+- `pop`   → menghapus data teratas stack
 
 ---
 
